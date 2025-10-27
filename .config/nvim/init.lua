@@ -1,0 +1,6 @@
+require("config.lazy")
+local neopywal = require("neopywal")
+neopywal.setup()
+vim.cmd.colorscheme("neopywal")
+vim.cmd.set("nowrap")
+vim.cmd.set("relativenumber")
